@@ -1,0 +1,13 @@
+# git files
+vs/
+bin/
+# my
+doc/
+
+
+
+# node 
+package-lock.json
+node_modules/
+# ENV file
+.env
